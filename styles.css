@@ -1,0 +1,163 @@
+:root {
+  --primary: hsl(25, 97%, 53%);
+  --white: hsl(0, 100%, 100%);
+  --neutral1: hsl(217, 12%, 63%);
+  --neutral2: hsl(213, 19%, 18%);
+  --neutral3: hsl(216, 12%, 8%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--neutral3);
+}
+
+.flex {
+  display: flex;
+}
+
+.hide {
+  display: none;
+}
+
+.rating,
+.thankyou {
+  background-color: var(--neutral2);
+  max-width: 600px;
+  padding: 2rem 3rem;
+  border-radius: 20px;
+}
+
+.rating img {
+  background-color: var(--neutral3);
+  padding: 1rem;
+  border-radius: 50%;
+}
+
+.rating h1,
+.thankyou h1 {
+  color: var(--white);
+  margin: 1rem 0;
+}
+
+.rating p,
+.thankyou p {
+  color: var(--neutral1);
+  margin: 1rem 0;
+  line-height: 1.8rem;
+}
+
+.rating ul {
+  list-style: none;
+  justify-content: space-between;
+  margin: 2rem 0;
+}
+
+ul li {
+  background-color: var(--neutral3);
+  padding: 1rem 1.3rem;
+  border-radius: 50%;
+  color: var(--white);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+ul li:hover {
+  background-color: var(--primary);
+}
+
+.active {
+  background-color: var(--white);
+  color: var(--neutral3);
+}
+
+.rating button {
+  width: 100%;
+  padding: 1rem;
+  background-color: var(--primary);
+  border: none;
+  border-radius: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.3rem;
+  cursor: pointer;
+}
+
+.rating button:hover {
+  background-color: var(--white);
+  color: var(--primary);
+}
+
+/* Thank you card */
+
+.thankyou {
+  text-align: center;
+}
+
+.thankyou p:first-of-type {
+  background-color: var(--neutral3);
+  width: 75%;
+  margin: 1.5rem auto;
+  border-radius: 15px;
+  color: var(--primary);
+  padding: 0.5rem;
+}
+
+/* ------------------------------
+   MOBILE RESPONSIVE
+--------------------------------*/
+
+@media (max-width: 600px) {
+  main {
+    padding: 1.5rem;
+  }
+
+  .rating,
+  .thankyou {
+    max-width: 100%;
+    padding: 1.8rem 1.6rem;
+  }
+
+  .rating h1,
+  .thankyou h1 {
+    font-size: 1.6rem;
+  }
+
+  .rating p,
+  .thankyou p {
+    font-size: 0.95rem;
+    line-height: 1.6rem;
+  }
+
+  .rating ul {
+    margin: 1.5rem 0;
+  }
+
+  ul li {
+    padding: 0.8rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .rating button {
+    padding: 0.9rem;
+    letter-spacing: 0.2rem;
+    font-size: 0.9rem;
+  }
+
+  .thankyou p:first-of-type {
+    width: 90%;
+    font-size: 0.9rem;
+  }
+}
